@@ -1,0 +1,2 @@
+# -SCOREc
+Bảng điểm
